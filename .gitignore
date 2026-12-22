@@ -1,0 +1,7 @@
+ticket.pkpass
+ticket.pdf
+encrypt.mjs
+*.key
+*.pass
+.env*
+test/
